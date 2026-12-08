@@ -1,0 +1,6 @@
+{
+  "name": "CivicResolve AI",
+  "description": "AI-powered municipal complaint triage, hazard detection, and citizen resolution workspace.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
